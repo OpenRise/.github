@@ -1,1 +1,9 @@
-OpenRise, popüler Minecraft sunucusu CraftRise için geliştirilen, linux için destek sunan ve açık kaynaklı bir başlatıcı (launcher) projesidir.
+<h1 align="center">OpenRise - Linux için açık kaynak kodlu CraftRise başlatıcısı</h1>
+
+<p align="center">
+  <img src="https://github.com/OpenRise/OpenRise/blob/main/icon-white.png" alt="icon-white.png" width="256" height="256">
+</p>
+
+<h5 align="center"> Tersine mühendislik projesidir - Profosyonelce yapılmamıştır </h5>
+
+<h5 align="center"> OpenRise, popüler Minecraft sunucusu CraftRise için geliştirilen, linux için destek sunan ve açık kaynaklı bir başlatıcı (launcher) projesidir </h5>
