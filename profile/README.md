@@ -1,5 +1,7 @@
 <h1 align="center">OpenRise - Linux için açık kaynak kodlu CraftRise başlatıcısı</h1>
 
+<h5 align="center"> DMCA Takedown yememek için kodları githubdan kaldırıyoruz ve artık kişisel gitea repolarında kod tutuyoruz, merak etmeyin en kısa zamanda githuba DMCA Takedown riski olmadan yükleyeceğiz </h5>
+
 <p align="center">
   <img src="https://github.com/OpenRise/OpenRise/blob/main/icon-white.png" alt="icon-white.png" width="256" height="256">
 </p>
